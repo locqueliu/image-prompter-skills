@@ -1,0 +1,25 @@
+Image prompter skills
+Copyright 2026 locqueliu
+
+This repository contains original workspace configuration, skills, and documentation prepared for the unified Image prompter skills project.
+
+Third-party prompt data acknowledgements:
+
+1. Nano Banana prompt-source derivatives
+   Source repository: YouMind-OpenLab/awesome-nano-banana-pro-prompts
+   Source URL: https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
+   Upstream license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Notes:
+   - The published Nano Banana runtime dataset in this repository is a trimmed derivative prepared for GitHub distribution size limits.
+   - Attribution to the upstream repository and license must be preserved.
+   - Changes from upstream include extraction, structuring, normalization, and trimming for runtime use.
+
+2. GPT-Image-2 prompt-source derivatives
+   Source repository: EvoLinkAI/awesome-gpt-image-2-prompts
+   Source URL: https://github.com/EvoLinkAI/awesome-gpt-image-2-prompts
+   Upstream license: Apache License 2.0
+   Notes:
+   - Prompt runtime data in this repository is derived from the upstream prompt collection.
+   - Changes from upstream include extraction, structuring, normalization, and runtime-focused pruning.
+
+The repository-level LICENSE applies to this repository's own code and documentation unless a file or derived data source states otherwise. Third-party source materials remain subject to their respective upstream licenses and attribution requirements.

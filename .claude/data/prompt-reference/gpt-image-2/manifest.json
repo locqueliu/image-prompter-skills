@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-04-26T23:47:49.418214+08:00",
+  "schema_version": "2",
+  "builder": "runtime-manifest",
+  "runtime_files": {
+    "prompt_records": ".claude/data/prompt-reference/prompts.ndjson",
+    "category_profiles": ".claude/data/prompt-reference/categories.json",
+    "diagnostics": ".claude/data/prompt-reference/manifest.json"
+  },
+  "source_strategy": {
+    "default_lookup_order": [
+      ".claude/data/prompt-reference/prompts.ndjson",
+      ".claude/data/prompt-reference/categories.json"
+    ],
+    "runtime_mode": "prompt-reference-only",
+    "local_structured_library_first": true,
+    "global_category_references_second": true
+  },
+  "entry_counts": {
+    "prompt_records": 191,
+    "retrieval_ready_prompt_records": 173,
+    "metadata_only_prompt_records": 18,
+    "recovered_prompt_records": 13,
+    "category_profiles": 5
+  },
+  "quality_tiers": {
+    "metadata-with-output": 8,
+    "recovered-complete": 12,
+    "complete": 113,
+    "prompt-only": 48,
+    "metadata-only": 10
+  },
+  "category_counts": {
+    "Portrait & Photography Cases": 31,
+    "Poster & Illustration Cases": 70,
+    "UI & Social Media Mockup Cases": 34,
+    "Comparison & Community Examples": 49,
+    "Character Design Cases": 7
+  },
+  "upstream_summary_counts": {
+    "readme_case_blocks": 160,
+    "structured_metadata_records": 191,
+    "raw_prompt_records": 72,
+    "total_index_entries": 191,
+    "retrieval_ready_entries": 173,
+    "metadata_only_entries": 18,
+    "unresolved_source_entries": 18,
+    "no_metadata_match_entries": 0,
+    "missing_prompt_entries": 18,
+    "missing_output_entries": 58,
+    "multiple_output_entries": 2,
+    "recovered_prompt_entries": 13
+  }
+}

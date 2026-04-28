@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-04-26T20:23:49.102Z",
+  "source_repo_path": "awesome-nano-banana-pro-prompts",
+  "source_readmes": [
+    "README_de-DE.md",
+    "README_es-419.md",
+    "README_es-ES.md",
+    "README_fr-FR.md",
+    "README_hi-IN.md",
+    "README_it-IT.md",
+    "README_ja-JP.md",
+    "README_ko-KR.md",
+    "README_pt-BR.md",
+    "README_pt-PT.md",
+    "README_th-TH.md",
+    "README_tr-TR.md",
+    "README_vi-VN.md",
+    "README_zh-TW.md",
+    "README_zh.md",
+    "README.md"
+  ],
+  "record_count": 4902,
+  "locale_count": 16,
+  "category_locale_count": 16,
+  "source_file_mtimes": {
+    "README_de-DE.md": "2026-04-26T10:28:35.009Z",
+    "README_es-419.md": "2026-04-26T10:28:35.012Z",
+    "README_es-ES.md": "2026-04-26T10:28:35.014Z",
+    "README_fr-FR.md": "2026-04-26T10:28:35.016Z",
+    "README_hi-IN.md": "2026-04-26T10:28:35.020Z",
+    "README_it-IT.md": "2026-04-26T10:28:35.022Z",
+    "README_ja-JP.md": "2026-04-26T10:28:35.025Z",
+    "README_ko-KR.md": "2026-04-26T10:28:35.027Z",
+    "README_pt-BR.md": "2026-04-26T10:28:35.031Z",
+    "README_pt-PT.md": "2026-04-26T10:28:35.032Z",
+    "README_th-TH.md": "2026-04-26T10:28:35.035Z",
+    "README_tr-TR.md": "2026-04-26T10:28:35.038Z",
+    "README_vi-VN.md": "2026-04-26T10:28:35.041Z",
+    "README_zh-TW.md": "2026-04-26T10:28:35.043Z",
+    "README_zh.md": "2026-04-26T10:28:35.046Z",
+    "README.md": "2026-04-26T10:28:35.007Z",
+    "nano-banana-pro-prompts-20260426.csv": "2026-04-26T18:50:00.518Z"
+  },
+  "build_mode": "runtime-only",
+  "source_repo_removed_after_build": true,
+  "import_sources": [
+    "nano-banana-pro-prompts-20260426.csv"
+  ],
+  "import_mode": "sourceLink-first-upsert",
+  "import_notes": [
+    "merged existing enriched corpus with CSV source rows",
+    "new records imported as english-only due local environment constraints",
+    "content preserved as opaque text when structured parsing was unsafe"
+  ],
+  "published_variant": "github-lightweight",
+  "published_variant_notes": [
+    "The GitHub-published runtime dataset is a trimmed subset of the local full dataset.",
+    "Selection preserves high-value structured, template-like, image-to-image, poster, cover, and portrait examples while staying under GitHub file size limits.",
+    "The full local dataset was retained outside the published file as prompts.full.ndjson during repository preparation."
+  ]
+}

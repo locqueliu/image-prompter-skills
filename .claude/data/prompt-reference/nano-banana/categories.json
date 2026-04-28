@@ -1,0 +1,4085 @@
+{
+  "generated_at": "2026-04-26T11:50:53.655Z",
+  "english_lookup": {
+    "by_slug": {
+      "profile-avatar": {
+        "slug": "profile-avatar",
+        "label": "Profile / Avatar",
+        "parent_group": "use-cases"
+      },
+      "social-media-post": {
+        "slug": "social-media-post",
+        "label": "Social Media Post",
+        "parent_group": "use-cases"
+      },
+      "infographic-edu-visual": {
+        "slug": "infographic-edu-visual",
+        "label": "Infographic / Edu Visual",
+        "parent_group": "use-cases"
+      },
+      "youtube-thumbnail": {
+        "slug": "youtube-thumbnail",
+        "label": "YouTube Thumbnail",
+        "parent_group": "use-cases"
+      },
+      "comic-storyboard": {
+        "slug": "comic-storyboard",
+        "label": "Comic / Storyboard",
+        "parent_group": "use-cases"
+      },
+      "product-marketing": {
+        "slug": "product-marketing",
+        "label": "Product Marketing",
+        "parent_group": "use-cases"
+      },
+      "ecommerce-main-image": {
+        "slug": "ecommerce-main-image",
+        "label": "E-commerce Main Image",
+        "parent_group": "use-cases"
+      },
+      "game-asset": {
+        "slug": "game-asset",
+        "label": "Game Asset",
+        "parent_group": "use-cases"
+      },
+      "poster-flyer": {
+        "slug": "poster-flyer",
+        "label": "Poster / Flyer",
+        "parent_group": "use-cases"
+      },
+      "app-web-design": {
+        "slug": "app-web-design",
+        "label": "App / Web Design",
+        "parent_group": "use-cases"
+      },
+      "photography": {
+        "slug": "photography",
+        "label": "Photography",
+        "parent_group": "style"
+      },
+      "cinematic-film-still": {
+        "slug": "cinematic-film-still",
+        "label": "Cinematic / Film Still",
+        "parent_group": "style"
+      },
+      "anime-manga": {
+        "slug": "anime-manga",
+        "label": "Anime / Manga",
+        "parent_group": "style"
+      },
+      "illustration": {
+        "slug": "illustration",
+        "label": "Illustration",
+        "parent_group": "style"
+      },
+      "sketch-line-art": {
+        "slug": "sketch-line-art",
+        "label": "Sketch / Line Art",
+        "parent_group": "style"
+      },
+      "comic-graphic-novel": {
+        "slug": "comic-graphic-novel",
+        "label": "Comic / Graphic Novel",
+        "parent_group": "style"
+      },
+      "3d-render": {
+        "slug": "3d-render",
+        "label": "3D Render",
+        "parent_group": "style"
+      },
+      "chibi-q-style": {
+        "slug": "chibi-q-style",
+        "label": "Chibi / Q-Style",
+        "parent_group": "style"
+      },
+      "isometric": {
+        "slug": "isometric",
+        "label": "Isometric",
+        "parent_group": "style"
+      },
+      "pixel-art": {
+        "slug": "pixel-art",
+        "label": "Pixel Art",
+        "parent_group": "style"
+      },
+      "oil-painting": {
+        "slug": "oil-painting",
+        "label": "Oil Painting",
+        "parent_group": "style"
+      },
+      "watercolor": {
+        "slug": "watercolor",
+        "label": "Watercolor",
+        "parent_group": "style"
+      },
+      "ink-chinese-style": {
+        "slug": "ink-chinese-style",
+        "label": "Ink / Chinese Style",
+        "parent_group": "style"
+      },
+      "retro-vintage": {
+        "slug": "retro-vintage",
+        "label": "Retro / Vintage",
+        "parent_group": "style"
+      },
+      "cyberpunk-sci-fi": {
+        "slug": "cyberpunk-sci-fi",
+        "label": "Cyberpunk / Sci-Fi",
+        "parent_group": "style"
+      },
+      "minimalism": {
+        "slug": "minimalism",
+        "label": "Minimalism",
+        "parent_group": "style"
+      },
+      "portrait-selfie": {
+        "slug": "portrait-selfie",
+        "label": "Portrait / Selfie",
+        "parent_group": "subjects"
+      },
+      "influencer-model": {
+        "slug": "influencer-model",
+        "label": "Influencer / Model",
+        "parent_group": "subjects"
+      },
+      "character": {
+        "slug": "character",
+        "label": "Character",
+        "parent_group": "subjects"
+      },
+      "group-couple": {
+        "slug": "group-couple",
+        "label": "Group / Couple",
+        "parent_group": "subjects"
+      },
+      "product": {
+        "slug": "product",
+        "label": "Product",
+        "parent_group": "subjects"
+      },
+      "food-drink": {
+        "slug": "food-drink",
+        "label": "Food / Drink",
+        "parent_group": "subjects"
+      },
+      "fashion-item": {
+        "slug": "fashion-item",
+        "label": "Fashion Item",
+        "parent_group": "subjects"
+      },
+      "animal-creature": {
+        "slug": "animal-creature",
+        "label": "Animal / Creature",
+        "parent_group": "subjects"
+      },
+      "vehicle": {
+        "slug": "vehicle",
+        "label": "Vehicle",
+        "parent_group": "subjects"
+      },
+      "architecture-interior": {
+        "slug": "architecture-interior",
+        "label": "Architecture / Interior",
+        "parent_group": "subjects"
+      },
+      "landscape-nature": {
+        "slug": "landscape-nature",
+        "label": "Landscape / Nature",
+        "parent_group": "subjects"
+      },
+      "cityscape-street": {
+        "slug": "cityscape-street",
+        "label": "Cityscape / Street",
+        "parent_group": "subjects"
+      },
+      "diagram-chart": {
+        "slug": "diagram-chart",
+        "label": "Diagram / Chart",
+        "parent_group": "subjects"
+      },
+      "text-typography": {
+        "slug": "text-typography",
+        "label": "Text / Typography",
+        "parent_group": "subjects"
+      },
+      "abstract-background": {
+        "slug": "abstract-background",
+        "label": "Abstract / Background",
+        "parent_group": "subjects"
+      }
+    },
+    "by_label": {
+      "profile / avatar": {
+        "slug": "profile-avatar",
+        "label": "Profile / Avatar",
+        "parent_group": "use-cases"
+      },
+      "social media post": {
+        "slug": "social-media-post",
+        "label": "Social Media Post",
+        "parent_group": "use-cases"
+      },
+      "infographic / edu visual": {
+        "slug": "infographic-edu-visual",
+        "label": "Infographic / Edu Visual",
+        "parent_group": "use-cases"
+      },
+      "youtube thumbnail": {
+        "slug": "youtube-thumbnail",
+        "label": "YouTube Thumbnail",
+        "parent_group": "use-cases"
+      },
+      "comic / storyboard": {
+        "slug": "comic-storyboard",
+        "label": "Comic / Storyboard",
+        "parent_group": "use-cases"
+      },
+      "product marketing": {
+        "slug": "product-marketing",
+        "label": "Product Marketing",
+        "parent_group": "use-cases"
+      },
+      "e-commerce main image": {
+        "slug": "ecommerce-main-image",
+        "label": "E-commerce Main Image",
+        "parent_group": "use-cases"
+      },
+      "game asset": {
+        "slug": "game-asset",
+        "label": "Game Asset",
+        "parent_group": "use-cases"
+      },
+      "poster / flyer": {
+        "slug": "poster-flyer",
+        "label": "Poster / Flyer",
+        "parent_group": "use-cases"
+      },
+      "app / web design": {
+        "slug": "app-web-design",
+        "label": "App / Web Design",
+        "parent_group": "use-cases"
+      },
+      "photography": {
+        "slug": "photography",
+        "label": "Photography",
+        "parent_group": "style"
+      },
+      "cinematic / film still": {
+        "slug": "cinematic-film-still",
+        "label": "Cinematic / Film Still",
+        "parent_group": "style"
+      },
+      "anime / manga": {
+        "slug": "anime-manga",
+        "label": "Anime / Manga",
+        "parent_group": "style"
+      },
+      "illustration": {
+        "slug": "illustration",
+        "label": "Illustration",
+        "parent_group": "style"
+      },
+      "sketch / line art": {
+        "slug": "sketch-line-art",
+        "label": "Sketch / Line Art",
+        "parent_group": "style"
+      },
+      "comic / graphic novel": {
+        "slug": "comic-graphic-novel",
+        "label": "Comic / Graphic Novel",
+        "parent_group": "style"
+      },
+      "3d render": {
+        "slug": "3d-render",
+        "label": "3D Render",
+        "parent_group": "style"
+      },
+      "chibi / q-style": {
+        "slug": "chibi-q-style",
+        "label": "Chibi / Q-Style",
+        "parent_group": "style"
+      },
+      "isometric": {
+        "slug": "isometric",
+        "label": "Isometric",
+        "parent_group": "style"
+      },
+      "pixel art": {
+        "slug": "pixel-art",
+        "label": "Pixel Art",
+        "parent_group": "style"
+      },
+      "oil painting": {
+        "slug": "oil-painting",
+        "label": "Oil Painting",
+        "parent_group": "style"
+      },
+      "watercolor": {
+        "slug": "watercolor",
+        "label": "Watercolor",
+        "parent_group": "style"
+      },
+      "ink / chinese style": {
+        "slug": "ink-chinese-style",
+        "label": "Ink / Chinese Style",
+        "parent_group": "style"
+      },
+      "retro / vintage": {
+        "slug": "retro-vintage",
+        "label": "Retro / Vintage",
+        "parent_group": "style"
+      },
+      "cyberpunk / sci-fi": {
+        "slug": "cyberpunk-sci-fi",
+        "label": "Cyberpunk / Sci-Fi",
+        "parent_group": "style"
+      },
+      "minimalism": {
+        "slug": "minimalism",
+        "label": "Minimalism",
+        "parent_group": "style"
+      },
+      "portrait / selfie": {
+        "slug": "portrait-selfie",
+        "label": "Portrait / Selfie",
+        "parent_group": "subjects"
+      },
+      "influencer / model": {
+        "slug": "influencer-model",
+        "label": "Influencer / Model",
+        "parent_group": "subjects"
+      },
+      "character": {
+        "slug": "character",
+        "label": "Character",
+        "parent_group": "subjects"
+      },
+      "group / couple": {
+        "slug": "group-couple",
+        "label": "Group / Couple",
+        "parent_group": "subjects"
+      },
+      "product": {
+        "slug": "product",
+        "label": "Product",
+        "parent_group": "subjects"
+      },
+      "food / drink": {
+        "slug": "food-drink",
+        "label": "Food / Drink",
+        "parent_group": "subjects"
+      },
+      "fashion item": {
+        "slug": "fashion-item",
+        "label": "Fashion Item",
+        "parent_group": "subjects"
+      },
+      "animal / creature": {
+        "slug": "animal-creature",
+        "label": "Animal / Creature",
+        "parent_group": "subjects"
+      },
+      "vehicle": {
+        "slug": "vehicle",
+        "label": "Vehicle",
+        "parent_group": "subjects"
+      },
+      "architecture / interior": {
+        "slug": "architecture-interior",
+        "label": "Architecture / Interior",
+        "parent_group": "subjects"
+      },
+      "landscape / nature": {
+        "slug": "landscape-nature",
+        "label": "Landscape / Nature",
+        "parent_group": "subjects"
+      },
+      "cityscape / street": {
+        "slug": "cityscape-street",
+        "label": "Cityscape / Street",
+        "parent_group": "subjects"
+      },
+      "diagram / chart": {
+        "slug": "diagram-chart",
+        "label": "Diagram / Chart",
+        "parent_group": "subjects"
+      },
+      "text / typography": {
+        "slug": "text-typography",
+        "label": "Text / Typography",
+        "parent_group": "subjects"
+      },
+      "abstract / background": {
+        "slug": "abstract-background",
+        "label": "Abstract / Background",
+        "parent_group": "subjects"
+      }
+    }
+  },
+  "locales": {
+    "de-DE": {
+      "locale": "de-DE",
+      "source_file": "README_de-DE.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Anwendungsfälle",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Profil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Social-Media-Beitrag",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infografik / Edu Visual",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube-Miniaturbild",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Comic / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Produktmarketing",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "E-Commerce-Hauptbild",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Spiel-Asset",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Plakat / Flyer",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "App- / Webdesign",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Stil",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografie",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Kinematisch / Filmstill",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Illustration",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Skizze / Strichzeichnung",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Comic / Graphic Novel",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D-Rendering",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Q-Style",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isometrisch",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel-Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Ölgemälde",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Aquarell",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Tinte / Chinesischer Stil",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Sci-Fi",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismus",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Hauptinhalt",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Porträt / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Model",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Charakter",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Gruppe / Paar",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Produkt",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Essen / Trinken",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Modeartikel",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Tier / Kreatur",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Fahrzeug",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Architektur / Interieur",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Landschaft / Natur",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Stadtbild / Straße",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagramm / Grafik",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Text / Typografie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Zusammenfassung / Hintergrund",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "es-419": {
+      "locale": "es-419",
+      "source_file": "README_es-419.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Casos de uso",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Perfil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Publicación en redes sociales",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infografía / Visual educativo",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniatura de YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Cómic / Guion gráfico",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing de producto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Imagen principal de e-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Activo de juego",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Póster / Volante",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Diseño de aplicaciones / web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Estilo",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografía",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Cine / Fotograma",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Ilustración",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Boceto / Arte lineal",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Cómic / Novela gráfica",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Renderizado 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Estilo Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isométrico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Pintura al óleo",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Acuarela",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Tinta / Estilo chino",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Ciencia ficción",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismo",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Asunto",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Retrato / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Modelo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personaje",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Grupo / Pareja",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Producto",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Comida y bebida",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Artículo de moda",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Criatura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Vehículo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Arquitectura / Interiores",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paisaje / Naturaleza",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paisaje urbano / Calle",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagrama / Gráfico",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Texto / Tipografía",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Resumen / Antecedentes",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "es-ES": {
+      "locale": "es-ES",
+      "source_file": "README_es-ES.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Casos de uso",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Perfil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Publicación en redes sociales",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infografía / Visual Educativo",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniatura de YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Cómic / Guion gráfico",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing de producto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Imagen principal de e-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Activo de juego",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Póster / Folleto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Diseño de aplicaciones / web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Estilo",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografía",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Cine / Fotograma de película",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Ilustración",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Boceto / Dibujo lineal",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Cómic / Novela gráfica",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Render 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Estilo Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isométrico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Pintura al óleo",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Acuarela",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Tinta / Estilo chino",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Ciberpunk / Ciencia ficción",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismo",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Contenido principal",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Retrato / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Modelo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personaje",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Grupo / Pareja",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Producto",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Comida / Bebida",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Artículo de moda",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Criatura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Vehículo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Arquitectura / Interiorismo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paisaje / Naturaleza",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paisaje urbano / Calle",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagrama / Gráfico",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Texto / Tipografía",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Resumen / Antecedentes",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "fr-FR": {
+      "locale": "fr-FR",
+      "source_file": "README_fr-FR.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Cas d'utilisation",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Profil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Publication sur les réseaux sociaux",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infographie / Visuel éducatif",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniature YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Bande dessinée / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing produit",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Image principale du e-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Ressource de jeu",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Affiche / Flyer",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Conception d'applications / de sites web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Style",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Photographie",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Image cinématographique / Photogramme de film",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Illustration",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Croquis / Dessin au trait",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Bande dessinée / Roman graphique",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Rendu 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Q-Style",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isométrique",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Peinture à l'huile",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Aquarelle",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Encre / Style Chinois",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Rétro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Science-fiction",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalisme",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Contenu principal",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Portrait / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influenceur / Mannequin",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personnage",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Groupe / Couple",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Produit",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Alimentation / Boissons",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Article de mode",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Créature",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Véhicule",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Architecture / Intérieur",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paysage / Nature",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paysage urbain / Rue",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagramme / Graphique",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Texte / Typographie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Résumé / Contexte",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "hi-IN": {
+      "locale": "hi-IN",
+      "source_file": "README_hi-IN.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "उपयोग के मामले",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "प्रोफ़ाइल / अवतार",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "सोशल मीडिया पोस्ट",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "इन्फोग्राफिक / शैक्षिक विज़ुअल",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube थंबनेल",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "कॉमिक / स्टोरीबोर्ड",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "प्रोडक्ट मार्केटिंग",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "ई-कॉमर्स मुख्य इमेज",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "गेम एसेट",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "पोस्टर / फ़्लायर",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "ऐप / वेब डिज़ाइन",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "शैली",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "फोटोग्राफी",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "सिनेमैटिक / फ़िल्म स्टिल",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "एनिमे / मंगा",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "चित्रण",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "स्केच / लाइन आर्ट",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "कॉमिक / ग्राफिक नॉवेल",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D रेंडर",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "चिबी / क्यू-स्टाइल",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "आइसोमेट्रिक",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "पिक्सेल आर्ट",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "तैल चित्रकला",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "वॉटरकलर",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "स्याही / चीनी शैली",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "रेट्रो / विंटेज",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "साइबरपंक / साइंस-फाई",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "मिनिमलिज़्म",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "मुख्य सामग्री",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "पोर्ट्रेट / सेल्फ़ी",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "इन्फ्लुएंसर / मॉडल",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "कैरेक्टर",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "समूह / युगल",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "उत्पाद",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "भोजन / पेय",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "फ़ैशन आइटम",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "पशु / जीव",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "वाहन",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "आर्किटेक्चर / इंटीरियर",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "लैंडस्केप / प्रकृति",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "शहर का नज़ारा / सड़क",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "आरेख / चार्ट",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "टेक्स्ट / टाइपोग्राफी",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "सार / पृष्ठभूमि",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "it-IT": {
+      "locale": "it-IT",
+      "source_file": "README_it-IT.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Casi d'uso",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Profilo / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Post sui social media",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infografica / Contenuto Visual Educativo",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniatura di YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Fumetto / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing di Prodotto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Immagine principale e-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Asset di gioco",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Poster / Volantino",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "App / Web Design",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Stile",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografia",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Fermo immagine cinematografico / Still fotografico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Illustrazione",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Schizzo / Line Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Fumetto / Graphic Novel",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Rendering 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Stile Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isometrico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Pittura a Olio",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Acquerello",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Inchiostro / Stile Cinese",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Sci-Fi",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismo",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Contenuto principale",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Ritratto / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Modello/a",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personaggio",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Gruppo / Coppia",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Prodotto",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Cibo / Bevande",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Articolo di moda",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animale / Creatura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Veicolo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Architettura / Interni",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paesaggio / Natura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paesaggio urbano / Strada",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagramma / Grafico",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Testo / Tipografia",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Abstract / Contesto",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "ja-JP": {
+      "locale": "ja-JP",
+      "source_file": "README_ja-JP.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "使用シーン",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "プロフィール / アバター",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "ソーシャルメディア投稿",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "インフォグラフィック / 教育ビジュアル",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube サムネイル",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "コミック / ストーリーボード",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "プロダクトマーケティング",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "E コマースのメイン画像",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "ゲームアセット",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "ポスター / チラシ",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "アプリ / Web デザイン",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "スタイル",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "写真撮影",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "シネマティック / フィルムスチル",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "アニメ / 漫画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "イラスト",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "スケッチ / 線画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "コミック / グラフィックノベル",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D レンダリング",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "ちび / Q スタイル",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "アイソメトリック",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "ピクセルアート",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "油絵",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "水彩",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "墨 / 中国風",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "レトロ / ヴィンテージ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "サイバーパンク / SF",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "ミニマリズム",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "本文",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "ポートレート / セルフィー",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "インフルエンサー / モデル",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "キャラクター",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "グループ / カップル",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "製品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "食品・飲料",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "ファッションアイテム",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "動物 / 生き物",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "車両",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "建築 / インテリア",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "風景 / 自然",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "街並み / ストリート",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "図 / チャート",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "テキスト / タイポグラフィ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "要旨 / 背景",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "ko-KR": {
+      "locale": "ko-KR",
+      "source_file": "README_ko-KR.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "사용 사례",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "프로필 / 아바타",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "소셜 미디어 게시물",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "인포그래픽 / 교육용 시각 자료",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube 썸네일",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "만화 / 스토리보드",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "제품 마케팅",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "전자상거래 메인 이미지",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "게임 에셋",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "포스터 / 전단지",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "앱 / 웹 디자인",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "스타일",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "사진술",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "시네마틱 / 영화 스틸컷",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "애니메이션 / 만화",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "일러스트레이션",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "스케치 / 선화",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "만화 / 그래픽 노블",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D 렌더링",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "치비 / Q-스타일",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "아이소메트릭",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "픽셀 아트",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "유화",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "수채화",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "잉크 / 중국풍",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "레트로 / 빈티지",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "사이버펑크 / SF",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "미니멀리즘",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "본문",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "인물 사진 / 셀카",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "인플루언서 / 모델",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "캐릭터",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "그룹 / 커플",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "제품",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "음식 / 음료",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "패션 아이템",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "동물 / 생명체",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "차량",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "건축 / 인테리어",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "풍경 / 자연",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "도시 풍경 / 거리",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "다이어그램 / 차트",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "텍스트 / 타이포그래피",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "초록 / 배경",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "pt-BR": {
+      "locale": "pt-BR",
+      "source_file": "README_pt-BR.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Casos de Uso",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Perfil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Publicação em Mídias Sociais",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infográfico / Edu Visual",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniatura do YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Quadrinhos / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing de Produto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Imagem Principal de E-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Ativo de Jogo",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Pôster / Flyer",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Design de Aplicativos / Web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Estilo",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografia",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Cinematográfico / Imagem de Filme",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Mangá",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Ilustração",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Esboço / Arte Linear",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Quadrinhos / Graphic Novel",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Renderização 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Estilo Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isométrico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Pintura a Óleo",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Aquarela",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Tinta / Estilo Chinês",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retrô / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Ficção Científica",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismo",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Corpo principal",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Retrato / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influenciador(a) / Modelo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personagem",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Grupo / Casal",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Produto",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Alimentos / Bebidas",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Item de Moda",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Criatura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Veículo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Arquitetura / Interiores",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paisagem / Natureza",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paisagem Urbana / Rua",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagrama / Gráfico",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Texto / Tipografia",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Resumo / Contexto",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "pt-PT": {
+      "locale": "pt-PT",
+      "source_file": "README_pt-PT.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Cenários de Uso",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Perfil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Publicação em Redes Sociais",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infográfico / Visual Educacional",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Miniatura do YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Banda desenhada / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Marketing de Produto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Imagem Principal de E-commerce",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Ativo de Jogo",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Pôster / Folheto",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Design de Aplicações / Web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Estilo",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotografia",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Cena de Cinema / Fotograma",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Mangá",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Ilustração",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Esboço / Arte Linear",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Banda Desenhada / Romance Gráfico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Renderização 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Estilo Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isométrico",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Pintura a Óleo",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Aquarela",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Tinta / Estilo Chinês",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retrô / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Ficção Científica",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalismo",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Conteúdo Principal",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Retrato / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influenciador(a) / Modelo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Personagem",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Grupo / Casal",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Produto",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Comida / Bebida",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Item de Moda",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Criatura",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Veículo",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Arquitetura / Interiores",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Paisagem / Natureza",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Paisagem urbana / Rua",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagrama / Gráfico",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Texto / Tipografia",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Resumo / Contexto",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "th-TH": {
+      "locale": "th-TH",
+      "source_file": "README_th-TH.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "กรณีการใช้งาน",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "โปรไฟล์ / รูปประจำตัว",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "โพสต์บนโซเชียลมีเดีย",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "อินโฟกราฟิก / ภาพประกอบเพื่อการศึกษา",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "ภาพขนาดย่อของ YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "คอมิก / สตอรี่บอร์ด",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "การตลาดผลิตภัณฑ์",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "ภาพหลักสำหรับอีคอมเมิร์ซ",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "สินทรัพย์เกม",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "โปสเตอร์ / ใบปลิว",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "การออกแบบแอป / เว็บ",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "สไตล์",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "การถ่ายภาพ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "ภาพยนตร์ / ภาพนิ่งจากภาพยนตร์",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "อนิเมะ / มังงะ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "ภาพประกอบ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "ภาพร่าง / ลายเส้น",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "การ์ตูน / นิยายภาพ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "ภาพเรนเดอร์ 3 มิติ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "จิบิ / Q-Style",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "ไอโซเมตริก",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "พิกเซลอาร์ต",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "ภาพวาดสีน้ำมัน",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "สีน้ำ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "หมึก / สไตล์จีน",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "ย้อนยุค / วินเทจ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "ไซเบอร์พังก์ / ไซไฟ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "มินิมอลลิสต์",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "เนื้อหาหลัก",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "ภาพบุคคล / เซลฟี่",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "อินฟลูเอนเซอร์ / นางแบบ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "ตัวละคร",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "กลุ่ม / คู่",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "ผลิตภัณฑ์",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "อาหาร / เครื่องดื่ม",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "ไอเทมแฟชั่น",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "สัตว์ / สิ่งมีชีวิต",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "ยานพาหนะ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "สถาปัตยกรรม / การตกแต่งภายใน",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "ทิวทัศน์ / ธรรมชาติ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "ทิวทัศน์เมือง / ถนน",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "แผนภาพ / แผนภูมิ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "ข้อความ / การจัดพิมพ์",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "บทคัดย่อ / ความเป็นมา",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "tr-TR": {
+      "locale": "tr-TR",
+      "source_file": "README_tr-TR.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Kullanım Senaryoları",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Profil / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Sosyal Medya Gönderisi",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "İnfografik / Eğitici Görsel",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube Küçük Resmi",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Çizgi Roman / Hikaye Taslağı",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Ürün Pazarlaması",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "E-ticaret Ana Görseli",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Oyun Varlığı",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Poster / El İlanı",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Uygulama / Web Tasarımı",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Tarz",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Fotoğrafçılık",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Sinematik / Film Karesi",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "İllüstrasyon",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Çizim / Çizgi Sanatı",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Çizgi Roman / Grafik Roman",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D Modelleme",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Q-Stil",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "İzometrik",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Piksel Sanatı",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Yağlı Boya Tablo",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Suluboya",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Mürekkep / Çin Tarzı",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Siberpunk / Bilim Kurgu",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalizm",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Ana İçerik",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Portre / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Model",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Karakter",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Grup / Çift",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Ürün",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Yiyecek / İçecek",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Moda Ürünü",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Hayvan / Yaratık",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Araç",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Mimari / İç Mekan",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Manzara / Doğa",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Şehir Manzarası / Sokak",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diyagram / Grafik",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Metin / Tipografi",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Özet / Arka Plan",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "vi-VN": {
+      "locale": "vi-VN",
+      "source_file": "README_vi-VN.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Các trường hợp sử dụng",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Hồ sơ / Ảnh đại diện",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Bài đăng trên mạng xã hội",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infographic / Hình ảnh giáo dục",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "Hình thu nhỏ trên YouTube",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Truyện tranh / Bảng phân cảnh",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Tiếp thị sản phẩm",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "Hình ảnh chính thương mại điện tử",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Tài sản trò chơi",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Áp phích / Tờ rơi",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "Thiết kế ứng dụng / web",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Phong cách",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Nhiếp ảnh",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Điện ảnh / Ảnh tĩnh từ phim",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Minh họa",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Phác Thảo / Nét Vẽ",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Truyện tranh / Tiểu thuyết đồ họa",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "Kết xuất 3D",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Phong cách Q",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Đẳng cự",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Nghệ thuật Pixel",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Tranh Sơn Dầu",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Màu nước",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Mực / Phong cách Trung Hoa",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Cổ điển / Cổ điển",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Khoa học viễn tưởng",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Chủ nghĩa tối giản",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Nội dung chính",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Chân dung / Ảnh tự chụp",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Người có ảnh hưởng / Người mẫu",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Nhân vật",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Nhóm / Cặp đôi",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Sản phẩm",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Thực phẩm / Đồ uống",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Mặt hàng thời trang",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Động vật / Sinh vật",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Phương tiện",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Kiến trúc / Nội thất",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Phong cảnh / Thiên nhiên",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Quang cảnh thành phố / Đường phố",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Sơ đồ / Biểu đồ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Văn bản / Kiểu chữ",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Tóm tắt / Bối cảnh",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "zh-TW": {
+      "locale": "zh-TW",
+      "source_file": "README_zh-TW.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "使用情境",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "個人檔案 / 頭像",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "社群媒體貼文",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "資訊圖表 / 教育視覺化內容",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube 縮圖",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "漫畫 / 分鏡腳本",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "產品行銷",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "電子商務主圖",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "遊戲素材",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "海報／傳單",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "App / 網站設計",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "風格",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "攝影",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "電影感 / 電影劇照",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "動畫 / 漫畫",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "插圖",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "草圖 / 線稿",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "漫畫 / 圖像小說",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D 渲染",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Q 版風格",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "等距視角",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "像素藝術",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "油畫",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "水彩",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "水墨 / 中式風格",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "復古 / 懷舊",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "賽博龐克 / 科幻",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "極簡主義",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "主體",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "人像 / 自拍",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "網紅 / 模特兒",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "角色",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "團體 / 情侶",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "產品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "食物 / 飲品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "時尚單品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "動物 / 生物",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "車輛",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "建築 / 室內設計",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "風景 / 大自然",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "城市景觀 / 街道",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "圖表",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "文字 / 字體排版",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "摘要 / 背景",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "locale": "zh",
+      "source_file": "README_zh.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "使用场景",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "个人资料 / 头像",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "社交媒体帖子",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "信息图 / 教育视觉图",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube 缩略图",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "漫画 / 故事板",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "产品营销",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "电商主图",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "游戏素材",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "海报 / 传单",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "App / 网页设计",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "风格",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "摄影",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "电影 / 电影剧照",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "动漫 / 漫画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "插画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "草图 / 线稿",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "漫画 / 图画小说",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D 渲染",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Q 版 / Q 萌风",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "等距",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "像素艺术",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "油画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "水彩画",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "水墨 / 中国风",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "复古 / 怀旧",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "赛博朋克 / 科幻",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "极简主义",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "主体",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "人像 / 自拍",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "网红 / 模特",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "角色",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "团体 / 情侣",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "产品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "食品 / 饮料",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "时尚单品",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "动物 / 生物",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "车辆",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "建筑 / 室内设计",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "风景 / 自然",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "城市风光 / 街道",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "图表",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "文本 / 排版",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "摘要 / 背景",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "locale": "en",
+      "source_file": "README.md",
+      "groups": [
+        {
+          "slug": "use-cases",
+          "label": "Use Cases",
+          "items": [
+            {
+              "slug": "profile-avatar",
+              "label": "Profile / Avatar",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "social-media-post",
+              "label": "Social Media Post",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "infographic-edu-visual",
+              "label": "Infographic / Edu Visual",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "youtube-thumbnail",
+              "label": "YouTube Thumbnail",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "comic-storyboard",
+              "label": "Comic / Storyboard",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "product-marketing",
+              "label": "Product Marketing",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "ecommerce-main-image",
+              "label": "E-commerce Main Image",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "game-asset",
+              "label": "Game Asset",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "poster-flyer",
+              "label": "Poster / Flyer",
+              "parent_group": "use-cases"
+            },
+            {
+              "slug": "app-web-design",
+              "label": "App / Web Design",
+              "parent_group": "use-cases"
+            }
+          ]
+        },
+        {
+          "slug": "style",
+          "label": "Style",
+          "items": [
+            {
+              "slug": "photography",
+              "label": "Photography",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cinematic-film-still",
+              "label": "Cinematic / Film Still",
+              "parent_group": "style"
+            },
+            {
+              "slug": "anime-manga",
+              "label": "Anime / Manga",
+              "parent_group": "style"
+            },
+            {
+              "slug": "illustration",
+              "label": "Illustration",
+              "parent_group": "style"
+            },
+            {
+              "slug": "sketch-line-art",
+              "label": "Sketch / Line Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "comic-graphic-novel",
+              "label": "Comic / Graphic Novel",
+              "parent_group": "style"
+            },
+            {
+              "slug": "3d-render",
+              "label": "3D Render",
+              "parent_group": "style"
+            },
+            {
+              "slug": "chibi-q-style",
+              "label": "Chibi / Q-Style",
+              "parent_group": "style"
+            },
+            {
+              "slug": "isometric",
+              "label": "Isometric",
+              "parent_group": "style"
+            },
+            {
+              "slug": "pixel-art",
+              "label": "Pixel Art",
+              "parent_group": "style"
+            },
+            {
+              "slug": "oil-painting",
+              "label": "Oil Painting",
+              "parent_group": "style"
+            },
+            {
+              "slug": "watercolor",
+              "label": "Watercolor",
+              "parent_group": "style"
+            },
+            {
+              "slug": "ink-chinese-style",
+              "label": "Ink / Chinese Style",
+              "parent_group": "style"
+            },
+            {
+              "slug": "retro-vintage",
+              "label": "Retro / Vintage",
+              "parent_group": "style"
+            },
+            {
+              "slug": "cyberpunk-sci-fi",
+              "label": "Cyberpunk / Sci-Fi",
+              "parent_group": "style"
+            },
+            {
+              "slug": "minimalism",
+              "label": "Minimalism",
+              "parent_group": "style"
+            }
+          ]
+        },
+        {
+          "slug": "subjects",
+          "label": "Subjects",
+          "items": [
+            {
+              "slug": "portrait-selfie",
+              "label": "Portrait / Selfie",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "influencer-model",
+              "label": "Influencer / Model",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "character",
+              "label": "Character",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "group-couple",
+              "label": "Group / Couple",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "product",
+              "label": "Product",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "food-drink",
+              "label": "Food / Drink",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "fashion-item",
+              "label": "Fashion Item",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "animal-creature",
+              "label": "Animal / Creature",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "vehicle",
+              "label": "Vehicle",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "architecture-interior",
+              "label": "Architecture / Interior",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "landscape-nature",
+              "label": "Landscape / Nature",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "cityscape-street",
+              "label": "Cityscape / Street",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "diagram-chart",
+              "label": "Diagram / Chart",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "text-typography",
+              "label": "Text / Typography",
+              "parent_group": "subjects"
+            },
+            {
+              "slug": "abstract-background",
+              "label": "Abstract / Background",
+              "parent_group": "subjects"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

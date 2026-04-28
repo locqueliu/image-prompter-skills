@@ -1,0 +1,483 @@
+{
+  "generated_at": "2026-04-26T23:47:49.418214+08:00",
+  "schema_version": "2",
+  "taxonomy": {
+    "by_slug": {
+      "character-design": {
+        "slug": "character-design",
+        "label": "Character Design Cases",
+        "parent_group": "use-cases"
+      },
+      "comparison-community": {
+        "slug": "comparison-community",
+        "label": "Comparison & Community Examples",
+        "parent_group": "use-cases"
+      },
+      "portrait-photography": {
+        "slug": "portrait-photography",
+        "label": "Portrait & Photography Cases",
+        "parent_group": "use-cases"
+      },
+      "poster-illustration": {
+        "slug": "poster-illustration",
+        "label": "Poster & Illustration Cases",
+        "parent_group": "use-cases"
+      },
+      "ui-social-media-mockup": {
+        "slug": "ui-social-media-mockup",
+        "label": "UI & Social Media Mockup Cases",
+        "parent_group": "use-cases"
+      }
+    }
+  },
+  "profiles": {
+    "character-design": {
+      "slug": "character-design",
+      "label": "Character Design Cases",
+      "description": "Character-sheet, reference-card, and character presentation prompts emphasizing design clarity, silhouette, identity, and presentation layout.",
+      "default_mode_bias": "text-to-image",
+      "reference_image_likelihood": "medium",
+      "text_in_image_likelihood": "medium",
+      "common_subject_tags": [
+        "character",
+        "vehicle",
+        "woman",
+        "product",
+        "city",
+        "ui"
+      ],
+      "common_style_tags": [
+        "anime",
+        "3d",
+        "cinematic",
+        "editorial",
+        "ink"
+      ],
+      "common_use_case_tags": [
+        "character",
+        "game",
+        "screenshot",
+        "poster",
+        "illustration",
+        "ui"
+      ],
+      "common_composition_tags": [
+        "horizontal",
+        "grid"
+      ],
+      "common_modes": [
+        "text-to-image",
+        "image-to-image"
+      ],
+      "retrieval_hints": [
+        "Prefer character-sheet or reference-card examples when consistency and readability matter.",
+        "Use this profile when the user wants structured character presentation, not just a single illustration.",
+        "If direct prompt cases are sparse, be explicit that this is category guidance rather than a close exact-case match."
+      ],
+      "prompt_guidance": {
+        "must_consider": [
+          "character identity",
+          "silhouette",
+          "costume language",
+          "presentation layout"
+        ],
+        "nice_to_have": [
+          "pose consistency",
+          "expression range",
+          "callouts",
+          "labeling"
+        ]
+      },
+      "representative_case_ids": [
+        "2046144801071079612",
+        "2046476566537080849",
+        "2046448773162033240",
+        "2044241997163311569",
+        "2045075682837836265"
+      ],
+      "fallback_case_ids": [
+        "2044241997163311569",
+        "2045281845391323175",
+        "2045025277538107420"
+      ],
+      "evidence": {
+        "entry_count": 7,
+        "retrieval_ready_count": 3,
+        "metadata_only_count": 4,
+        "unresolved_source_count": 4,
+        "support_strength": "moderate",
+        "average_tag_density": 0.4429,
+        "text_in_image_ratio": 0.4286,
+        "image_to_image_count": 1
+      },
+      "stats": {
+        "entry_count": 7,
+        "retrieval_ready_count": 3,
+        "metadata_only_count": 4,
+        "text_in_image_ratio": 0.4286,
+        "image_to_image_count": 1
+      }
+    },
+    "comparison-community": {
+      "slug": "comparison-community",
+      "label": "Comparison & Community Examples",
+      "description": "Experimental, comparison-driven, remix, or community-style cases that are useful when the request is unusual, hybrid, or exploratory.",
+      "default_mode_bias": "mixed",
+      "reference_image_likelihood": "medium",
+      "text_in_image_likelihood": "medium",
+      "common_subject_tags": [
+        "ui",
+        "character",
+        "woman",
+        "man",
+        "vehicle",
+        "city"
+      ],
+      "common_style_tags": [
+        "photorealistic",
+        "eastern",
+        "surreal",
+        "cinematic",
+        "luxury",
+        "minimal"
+      ],
+      "common_use_case_tags": [
+        "screenshot",
+        "portrait",
+        "game",
+        "illustration",
+        "social",
+        "ui"
+      ],
+      "common_composition_tags": [
+        "screenshot-like",
+        "vertical",
+        "close-up",
+        "side profile",
+        "horizontal",
+        "layout-heavy"
+      ],
+      "common_modes": [
+        "text-to-image",
+        "image-to-image"
+      ],
+      "retrieval_hints": [
+        "Use this profile when the request is cross-genre, experimental, or not well covered by a cleaner production category.",
+        "Prefer representative examples with explicit transformation or mashup behavior when editing intent is strong.",
+        "Use profile guidance when exact case-level matches are sparse but the request still resembles community experiments."
+      ],
+      "prompt_guidance": {
+        "must_consider": [
+          "intent clarity",
+          "transformation scope",
+          "hybrid style control"
+        ],
+        "nice_to_have": [
+          "narrative framing",
+          "comparison framing",
+          "novelty constraints"
+        ]
+      },
+      "representative_case_ids": [
+        "2045418028733538620",
+        "2045000106919997637",
+        "2046493442428039212",
+        "2046410519595348397",
+        "2046406024303976904"
+      ],
+      "fallback_case_ids": [
+        "2047165092253532461",
+        "2047194375000932456",
+        "2047190320064925845"
+      ],
+      "evidence": {
+        "entry_count": 49,
+        "retrieval_ready_count": 41,
+        "metadata_only_count": 8,
+        "unresolved_source_count": 8,
+        "support_strength": "strong",
+        "average_tag_density": 0.3041,
+        "text_in_image_ratio": 0.1224,
+        "image_to_image_count": 6
+      },
+      "stats": {
+        "entry_count": 49,
+        "retrieval_ready_count": 41,
+        "metadata_only_count": 8,
+        "text_in_image_ratio": 0.1224,
+        "image_to_image_count": 6
+      }
+    },
+    "portrait-photography": {
+      "slug": "portrait-photography",
+      "label": "Portrait & Photography Cases",
+      "description": "Portrait-led, photography-like prompts focused on people, lighting, lenses, mood, and realism control.",
+      "default_mode_bias": "text-to-image",
+      "reference_image_likelihood": "medium",
+      "text_in_image_likelihood": "low",
+      "common_subject_tags": [
+        "man",
+        "woman",
+        "product",
+        "ui",
+        "idol",
+        "character"
+      ],
+      "common_style_tags": [
+        "photorealistic",
+        "cinematic",
+        "minimal",
+        "editorial",
+        "ink",
+        "eastern"
+      ],
+      "common_use_case_tags": [
+        "portrait",
+        "ui",
+        "character",
+        "screenshot",
+        "product",
+        "editorial"
+      ],
+      "common_composition_tags": [
+        "vertical",
+        "layout-heavy",
+        "grid",
+        "full body",
+        "close-up",
+        "screenshot-like"
+      ],
+      "common_modes": [
+        "text-to-image",
+        "image-to-image"
+      ],
+      "retrieval_hints": [
+        "Prioritize identity, lens feel, lighting, and framing.",
+        "When the user wants realism, prefer photorealistic and cinematic portrait cases.",
+        "When the user wants social-style output, prefer selfie, snapshot, or screenshot-like portrait examples."
+      ],
+      "prompt_guidance": {
+        "must_consider": [
+          "subject identity",
+          "camera feel",
+          "lighting",
+          "framing"
+        ],
+        "nice_to_have": [
+          "skin texture",
+          "environment cues",
+          "mood",
+          "wardrobe"
+        ]
+      },
+      "representative_case_ids": [
+        "2045052982728016131",
+        "2045092449803284923",
+        "2045167461147042202",
+        "2046151898621993364",
+        "2046483268019884384"
+      ],
+      "fallback_case_ids": [],
+      "evidence": {
+        "entry_count": 31,
+        "retrieval_ready_count": 31,
+        "metadata_only_count": 0,
+        "unresolved_source_count": 0,
+        "support_strength": "strong",
+        "average_tag_density": 0.7645,
+        "text_in_image_ratio": 0.6774,
+        "image_to_image_count": 6
+      },
+      "stats": {
+        "entry_count": 31,
+        "retrieval_ready_count": 31,
+        "metadata_only_count": 0,
+        "text_in_image_ratio": 0.6774,
+        "image_to_image_count": 6
+      }
+    },
+    "poster-illustration": {
+      "slug": "poster-illustration",
+      "label": "Poster & Illustration Cases",
+      "description": "Poster, campaign, key visual, illustration, and infographic-style prompt references with stronger layout and typography tendencies.",
+      "default_mode_bias": "text-to-image",
+      "reference_image_likelihood": "low",
+      "text_in_image_likelihood": "high",
+      "common_subject_tags": [
+        "city",
+        "ui",
+        "man",
+        "vehicle",
+        "product",
+        "character"
+      ],
+      "common_style_tags": [
+        "cinematic",
+        "luxury",
+        "minimal",
+        "photorealistic",
+        "editorial",
+        "eastern"
+      ],
+      "common_use_case_tags": [
+        "poster",
+        "illustration",
+        "screenshot",
+        "ui",
+        "travel",
+        "infographic"
+      ],
+      "common_composition_tags": [
+        "layout-heavy",
+        "vertical",
+        "square",
+        "horizontal",
+        "full body",
+        "grid"
+      ],
+      "common_modes": [
+        "text-to-image",
+        "image-to-image"
+      ],
+      "retrieval_hints": [
+        "Prefer typography-aware and layout-heavy examples when the user needs visible text.",
+        "Use poster references when hierarchy and graphic readability matter more than realism.",
+        "Use illustration-heavy references when stylization or symbolic composition matters more than literal scene reproduction."
+      ],
+      "prompt_guidance": {
+        "must_consider": [
+          "visual hierarchy",
+          "text placement",
+          "composition",
+          "style direction"
+        ],
+        "nice_to_have": [
+          "negative space",
+          "color palette",
+          "brand tone",
+          "format ratio"
+        ]
+      },
+      "representative_case_ids": [
+        "2046224777208361126",
+        "2046228485841334559",
+        "2046243132774494607",
+        "2046523198116889064",
+        "2047780974709346606"
+      ],
+      "fallback_case_ids": [
+        "2045513933096636575",
+        "2045560665071579160",
+        "2045527750606487877"
+      ],
+      "evidence": {
+        "entry_count": 70,
+        "retrieval_ready_count": 66,
+        "metadata_only_count": 4,
+        "unresolved_source_count": 4,
+        "support_strength": "strong",
+        "average_tag_density": 0.5986,
+        "text_in_image_ratio": 1.0,
+        "image_to_image_count": 17
+      },
+      "stats": {
+        "entry_count": 70,
+        "retrieval_ready_count": 66,
+        "metadata_only_count": 4,
+        "text_in_image_ratio": 1.0,
+        "image_to_image_count": 17
+      }
+    },
+    "ui-social-media-mockup": {
+      "slug": "ui-social-media-mockup",
+      "label": "UI & Social Media Mockup Cases",
+      "description": "UI, social feed, mockup, slide, livestream, and interface-like prompt references with strong layout and screenshot behavior.",
+      "default_mode_bias": "text-to-image",
+      "reference_image_likelihood": "high",
+      "text_in_image_likelihood": "high",
+      "common_subject_tags": [
+        "ui",
+        "product",
+        "man",
+        "character",
+        "city",
+        "woman"
+      ],
+      "common_style_tags": [
+        "eastern",
+        "photorealistic",
+        "cinematic",
+        "3d",
+        "cyberpunk",
+        "ink"
+      ],
+      "common_use_case_tags": [
+        "ui",
+        "mockup",
+        "social",
+        "screenshot",
+        "game",
+        "infographic"
+      ],
+      "common_composition_tags": [
+        "screenshot-like",
+        "vertical",
+        "layout-heavy",
+        "close-up",
+        "top-down",
+        "full body"
+      ],
+      "common_modes": [
+        "text-to-image",
+        "image-to-image"
+      ],
+      "retrieval_hints": [
+        "Prioritize layout-heavy, screenshot-like, and text-aware examples.",
+        "Use this category when fidelity to interface structure matters more than painterly style.",
+        "If the user is editing an existing design or screenshot, prefer reference-aware and image-to-image leaning examples."
+      ],
+      "prompt_guidance": {
+        "must_consider": [
+          "layout",
+          "interface hierarchy",
+          "screen density",
+          "visible text requirements"
+        ],
+        "nice_to_have": [
+          "device framing",
+          "brand style",
+          "color system",
+          "interaction state"
+        ]
+      },
+      "representative_case_ids": [
+        "2046501587762188535",
+        "2047904483359760677",
+        "2047935217231663186",
+        "2045504669401653414",
+        "2046048929490612464"
+      ],
+      "fallback_case_ids": [
+        "2047198655371759973",
+        "2047208708459966846"
+      ],
+      "evidence": {
+        "entry_count": 34,
+        "retrieval_ready_count": 32,
+        "metadata_only_count": 2,
+        "unresolved_source_count": 2,
+        "support_strength": "strong",
+        "average_tag_density": 0.65,
+        "text_in_image_ratio": 0.4118,
+        "image_to_image_count": 3
+      },
+      "stats": {
+        "entry_count": 34,
+        "retrieval_ready_count": 32,
+        "metadata_only_count": 2,
+        "text_in_image_ratio": 0.4118,
+        "image_to_image_count": 3
+      }
+    }
+  }
+}
